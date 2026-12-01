@@ -2,8 +2,6 @@
 ```jldoctest OppositeCategory.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/OppositeCategory.g
-
 julia> true
 true
 

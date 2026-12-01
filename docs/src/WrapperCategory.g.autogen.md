@@ -2,8 +2,6 @@
 ```jldoctest WrapperCategory.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/WrapperCategory.g
-
 julia> true
 true
 

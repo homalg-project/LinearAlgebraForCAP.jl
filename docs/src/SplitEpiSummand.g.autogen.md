@@ -2,8 +2,6 @@
 ```jldoctest SplitEpiSummand.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/SplitEpiSummand.g
-
 julia> true
 true
 

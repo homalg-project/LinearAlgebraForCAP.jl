@@ -2,8 +2,6 @@
 ```jldoctest HomogeneousLinearSystems.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/HomogeneousLinearSystems.g
-
 julia> true
 true
 

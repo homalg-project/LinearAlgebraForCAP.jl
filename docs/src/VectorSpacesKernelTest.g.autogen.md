@@ -2,8 +2,6 @@
 ```jldoctest VectorSpacesKernelTest.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/VectorSpacesKernelTest.g
-
 julia> Q = HomalgFieldOfRationals();
 
 julia> vec = MatrixCategory( Q );
@@ -40,8 +38,6 @@ julia> KernelEmbedding( alpha )
 ```jldoctest VectorSpacesKernelTest.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/VectorSpacesKernelTest.g
-
 julia> Q = HomalgFieldOfRationals();
 
 julia> vec = MatrixCategory( Q );
@@ -74,8 +70,6 @@ false
 
 ```jldoctest VectorSpacesKernelTest.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
-
-julia> # extracted from examples/VectorSpacesKernelTest.g
 
 julia> Q = HomalgFieldOfRationals();
 

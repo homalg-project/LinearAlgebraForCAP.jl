@@ -2,8 +2,6 @@
 ```jldoctest Functors.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/Functors.g
-
 julia> true
 true
 

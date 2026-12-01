@@ -2,8 +2,6 @@
 ```jldoctest VectorSpacesPullback.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/VectorSpacesPullback.g
-
 julia> Q = HomalgFieldOfRationals();
 
 julia> vec = MatrixCategory( Q );

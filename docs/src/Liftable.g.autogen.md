@@ -2,8 +2,6 @@
 ```jldoctest Liftable.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/Liftable.g
-
 julia> field = HomalgFieldOfRationals( );
 
 julia> vec = MatrixCategory( field );

@@ -2,8 +2,6 @@
 ```jldoctest HomologyObject.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/HomologyObject.g
-
 julia> field = HomalgFieldOfRationals( );
 
 julia> vec = MatrixCategory( field );

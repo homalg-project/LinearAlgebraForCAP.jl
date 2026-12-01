@@ -2,8 +2,6 @@
 ```jldoctest Example.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/Example.g
-
 julia> true
 true
 
@@ -36,8 +34,6 @@ julia> alpha = VectorSpaceMorphism( a, homalg_matrix, b )
 
 ```jldoctest Example.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
-
-julia> # extracted from examples/Example.g
 
 julia> alphap = homalg_matrix/vec;
 
@@ -97,8 +93,6 @@ julia> u = UniversalMorphismFromDirectSum( [ b, b ], [ i1, i2 ] )
 
 ```jldoctest Example.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
-
-julia> # extracted from examples/Example.g
 
 julia> KernelObjectFunctorial( u, IdentityMorphism( Source( u ) ), u ) == IdentityMorphism( MatrixCategoryObject( vec, 3 ) )
 true
@@ -281,8 +275,6 @@ julia> d = MatrixCategoryObject( vec, 1 )
 
 ```jldoctest Example.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
-
-julia> # extracted from examples/Example.g
 
 julia> pre_compose = MonoidalPreComposeMorphism( a, b, c )
 <A morphism in Category of matrices over Q>

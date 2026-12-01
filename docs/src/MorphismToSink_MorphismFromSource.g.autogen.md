@@ -2,8 +2,6 @@
 ```jldoctest MorphismToSink_MorphismFromSource.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/MorphismToSink_MorphismFromSource.g
-
 julia> field = HomalgFieldOfRationals( );
 
 julia> vec = MatrixCategory( field );

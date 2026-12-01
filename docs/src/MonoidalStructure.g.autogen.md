@@ -2,8 +2,6 @@
 ```jldoctest MonoidalStructure.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP
 
-julia> # extracted from examples/MonoidalStructure.g
-
 julia> true
 true
 
