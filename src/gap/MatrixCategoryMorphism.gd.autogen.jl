@@ -31,7 +31,7 @@
 #! in the category of matrices over $F$.
 #! The output is the morphism $S \rightarrow R$ in the category
 #! of matrices over $F$ whose underlying matrix is given by $M$.
-#! @Returns a morphism in $\mathrm[Hom](S,R)$
+#! @Returns a morphism in $\mathrm{Hom}(S,R)$
 #! @Arguments S, M, R
 @DeclareOperation( "VectorSpaceMorphism",
                   [ IsVectorSpaceObject, IsHomalgMatrix, IsVectorSpaceObject ] );

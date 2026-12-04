@@ -124,6 +124,6 @@ end );
                
   function( vector_space_object )
     
-    return @Concatenation( LaTeXOutput( UnderlyingRing( CapCategory( vector_space_object ) ) ), "^[1 \\times ", StringGAP( AsInteger( vector_space_object ) ), "]" );
+    return @Concatenation( LaTeXOutput( UnderlyingRing( CapCategory( vector_space_object ) ) ), "^{1 \\times ", StringGAP( AsInteger( vector_space_object ) ), "}" );
     
 end );
