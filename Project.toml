@@ -7,7 +7,7 @@ authors = [
 ]
 
 # Transpiled from GAP's LinearAlgebraForCAP v2026.12-01
-version = "0.2.8"
+version = "0.2.9"
 
 # Current dependencies of GAP's LinearAlgebraForCAP v2026.12-01
 # NeededOtherPackages:

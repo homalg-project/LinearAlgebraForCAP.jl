@@ -11,6 +11,10 @@
 
 This is the Julia version of the [CAP-based][CAP_based] package [LinearAlgebraForCAP][LinearAlgebraForCAP].
 
+Loading LinearAlgebraForCAP also re-exports the exported names of its direct
+dependencies, except module names and names excluded by CAP's GAP emulation.
+This includes names re-exported by those dependencies.
+
 ## Release status
 
 | Package | Release status |
